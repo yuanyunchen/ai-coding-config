@@ -15,6 +15,13 @@ The reviewed skill-refactor proposal was approved on 2026-07-01. On 2026-07-03 t
 - Put reusable examples in references/examples.md. Keep principles, a format reference and routing in the main file. Tell the reader to select the closest example and use its skeleton before writing.
 - Keep one canonical instance of every caveat or statement about how a mechanism works. When it occurs ≥2 times within a skill, replace duplicates with short pointers.
 
+## Workflow instructions
+
+- State the role or aim, when the workflow applies, its required inputs and its deliverable. Keep scope limits next to the instructions they qualify.
+- Order steps by dependency and identify independent work. For each meaningful step, state when to act, what it produces and how the result changes the next decision. For a handoff, specify who takes over, what evidence they need and what they return.
+- Define the evidence that permits acceptance or requires revision. Distinguish structural checks from checks of the actual result. Name the deliverables and any limitations; keep scratch files out of the handoff.
+- Before finalizing the text, walk through a normal run and a representative failure. Check that the required tools, inputs and outputs support each decision, reconcile instructions that disagree and mark what could not be verified. Trim narration and internal details that do not change what the agent does, decides or delivers.
+
 ## Description and trigger budget
 
 - The description occupies every session's registry under skillListingBudgetFraction. Its only job is discovery. Use the fixed three-part form: one sentence on purpose and core function, trigger conditions and terms, and one sentence on scope boundaries. The user adopted this form on 2026-07-03 using the four management skills as examples. Mode tables, submodules, commands, usage, workflow steps and history belong in the body.

@@ -48,7 +48,7 @@ High-level discussion may proactively consider: user scenarios, goals and non-go
 | Receiving the task | Explain the core problem, confirm goal, time and hard constraints, find major ambiguities | Do not make engineering preparation wait for a complete design |
 | Defining requirements | Separate core requirements, necessary quality and optional highlights; help define success and failure | Do not require the user to confirm every detail |
 | Exploring architecture | Compare genuinely different routes, the main tradeoffs and the technical assumptions | Do not dress up as certainty a judgment that lacks code context |
-| First prototype | Define the minimal end-to-end experience and help the user judge the direction | Do not keep widening scope automatically during development |
+| First prototype | Define the minimal end-to-end experience, what would support or rule out the direction, and what the prototype cannot establish | Do not keep widening scope automatically during development |
 | Feedback and optimization | Explain actual results, failure categories and what is most worth improving | Do not reopen the architecture discussion for every small bug |
 | External collaboration | Help the user settle whom to ask what, and how different answers change the action | Do not vaguely ask to "align once more" |
 | Delivery | Help the user explain the goal, solution, evidence, tradeoffs and limits | Do not present a missing core capability as a showcase highlight |

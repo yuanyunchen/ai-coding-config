@@ -65,13 +65,31 @@ Run `./agent-config <command> -h` for full options. Every command except `pull` 
 
 | Area | Skills |
 |---|---|
-| Engineering workflow | `coding-partner`, `ponytail`, `webapp-testing`, `claude-delegation`, `codex-delegation` |
+| Engineering workflow | `coding-partner`, `optimize-partner` (manual), `ponytail`, `webapp-testing`, `claude-delegation`, `codex-delegation` |
 | Planning and design | `design-partner`, `grill-me`, `design-principles`, `teach` |
-| Agent system management | `harness-management`, `memory-management`, `workspace-management`, `project-management`, `claude-md-improver`, `writing-rules` |
+| Agent system management | `harness-management`, `skill-partner` (manual), `memory-management`, `workspace-management`, `project-management`, `claude-md-improver`, `writing-rules` |
 | Content extraction | `file-content-extraction`, `webpage-content-extraction`, `pdf` |
 | Output and reporting | `frontend-pipeline`, `explainer`, `write-report` |
 | Integrations | `slack-bot`, `feishu-task-management`, `bytedcli` |
 | Personal | `ethan-job-apply` |
+
+#### Partner skills
+
+Two optional entry points bring workflows from MyCodeAgent into the existing harness. Invoke them by name using your tool's normal skill controls; they do not replace the default coding or harness workflows.
+
+| Manual skill | When to use it | Example request |
+|---|---|---|
+| [`skill-partner`](config/skills/skill-partner/SKILL.md), formerly `mycode-skill` in MyCodeAgent | Turn a repeatable workflow into an agent guide with actionable steps, acceptance evidence, and handoffs. It uses `harness-management` for placement and approvals. | “Use `skill-partner` to document how to run this pipeline and interpret its results.” |
+| [`optimize-partner`](config/skills/optimize-partner/SKILL.md), formerly `myagent-optimize` in MyCodeAgent | Profile a baseline, fix a measured bottleneck, and compare the final candidate against the baseline. A faster path that skips or approximates work stays opt-in until it clears the quality and performance checks. | “Use `optimize-partner` to speed up this pipeline and verify that its outputs still match.” |
+
+The existing skills keep their names and invocation rules:
+
+- [`design-partner`](config/skills/design-partner/SKILL.md) makes the first prototype's decision criteria and limits explicit. Its manual and voice behavior are unchanged.
+- [`coding-partner`](config/skills/coding-partner/SKILL.md) adds bug reproduction, focused regression checks, and a verdict for each material acceptance criterion. Its Slack and review rules are unchanged.
+- [`grill-me`](config/skills/grill-me/SKILL.md) prioritizes the decisions that matter and closes with decisions and remaining risks. It still asks one question per turn; `--docs` still routes to the glossary and ADR workflow.
+- [`harness-management` skill authoring](config/skills/harness-management/subskills/skill-authoring/SKILL.md) adds guidance on writing executable workflows and checking a normal run and a representative failure. It remains the shared authoring guide.
+
+`ponytail` and `/code-review` are unchanged. Adding the skills to this snapshot does not install them into an existing agent home; use the normal deployment workflow when you want to install them.
 
 ### Subagents and commands
 

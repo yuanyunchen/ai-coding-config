@@ -57,6 +57,7 @@ Run `./agent-config <command> -h` for full options. Every command except `pull` 
 | [`config/commands/`](config/commands/) | Slash commands |
 | [`config/hooks/`](config/hooks/) | Self-owned Claude Code hooks, with tests |
 | [`config/plugins/`](config/plugins/README.md) | Raw plugin packages per platform and the `manifest.json` that controls enable state |
+| `config/appearance/` | macOS defaults for iTerm2 and the Cursor / Grok Build editor and integrated terminal |
 | `config/claude-personal/`, `config/codex-personal/` | Portable subset of personal settings and status-line layout |
 | [`scripts/`](scripts/) | Implementation behind `./agent-config` |
 | [`tests/`](tests/) | Tests for settings merging, skill isolation and platform behavior |

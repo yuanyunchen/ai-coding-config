@@ -95,6 +95,11 @@ if [ -f "$CONFIG/codex-personal/config.personal.toml" ]; then
     python3 "$SCRIPTS_DIR/codex-personal.py" deploy "$CONFIG/codex-personal/config.personal.toml" "$CODEX/config.toml" $DRY_FLAG
 fi
 
+if [ "$DO_SYNC" -eq 1 ]; then
+    echo "[macOS 外观]"
+    python3 "$SCRIPTS_DIR/appearance.py" $DRY_FLAG
+fi
+
 if [ -f "$CONFIG/plugins/manifest.json" ]; then
     echo "[plugins deploy]"
     "$SCRIPTS_DIR/plugins.sh" deploy $DRY_FLAG

@@ -38,8 +38,8 @@ Each package lives at `{platform}/{enabled|disabled}/{name}__{marketplace}/` and
 |--|------|----------|
 | Cross-platform | No — installed separately on each platform | `plugins sync` (claude -> cursor/codex) |
 | Claude Code | `plugins install` | marketplace + vendor |
-| Cursor | Installed in the IDE (e.g. continual-learning) | sync or `plugins deploy --platform cursor` |
-| Examples | ralph-loop, continual-learning | code-review, parallel |
+| Cursor | Installed in the IDE (e.g. Superpowers) | sync or `plugins deploy --platform cursor` |
+| Examples | ralph-loop, Superpowers | code-review, parallel |
 
 ## New machine
 
@@ -66,7 +66,6 @@ Entries under `cursor.enabledPlugins` in `manifest.json` that come from `@cursor
 
 - `parallel@cursor-public`
 - `browse@cursor-public`
-- `continual-learning@cursor-public` (hook)
 - `superpowers@cursor-public` (hook; on Cursor the marketplace is cursor-public, a different ID from Claude Code's superpowers-marketplace)
 
 ## Installed plugins
@@ -96,7 +95,7 @@ _Updated: 2026-11-19 05:09 UTC_
 
 ## cursor
 
-**Enabled in manifest**: 3 · **Git snapshots**: 10
+**Enabled in manifest**: 2 · **Git snapshots**: 9
 
 | pluginId | kind | version | snapshot |
 |----------|------|---------|----------|
@@ -104,7 +103,6 @@ _Updated: 2026-11-19 05:09 UTC_
 | `claude-md-management@claude-plugins-official` | portable (off) | 1.0.0 | `cursor/disabled/claude-md-management__claude-plugins-official/` |
 | `code-review@claude-plugins-official` | portable (off) | unknown | `cursor/disabled/code-review__claude-plugins-official/` |
 | `code-simplifier@claude-plugins-official` | portable (off) | 1.0.0 | `cursor/disabled/code-simplifier__claude-plugins-official/` |
-| `continual-learning@cursor-public` | hook | 1.0.0 | `cursor/enabled/continual-learning__cursor-public/` |
 | `feature-dev@claude-plugins-official` | portable (off) | unknown | `cursor/disabled/feature-dev__claude-plugins-official/` |
 | `parallel@cursor-public` | portable (off) | 0.2.1 | `cursor/disabled/parallel__cursor-public/` |
 | `session-report@claude-plugins-official` | portable (off) | unknown | `cursor/disabled/session-report__claude-plugins-official/` |

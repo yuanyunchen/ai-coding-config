@@ -21,7 +21,6 @@
     "enabledPlugins": {
       "parallel@cursor-public": false,
       "browse@cursor-public": true,
-      "continual-learning@cursor-public": true,
       "claude-md-management@claude-plugins-official": false,
       "code-review@claude-plugins-official": false,
       "code-simplifier@claude-plugins-official": false,
@@ -68,7 +67,6 @@
       "superpowers@superpowers-marketplace"
     ],
     "cursor": [
-      "continual-learning@cursor-public",
       "superpowers@cursor-public"
     ],
     "codex": [

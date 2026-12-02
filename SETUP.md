@@ -14,6 +14,7 @@ For day-to-day maintenance, see the [README](./README.md).
 - [ ] Install `bytedcli` and sign in with your ByteDance account
 - [ ] Install `ccstatusline` and `jq` (Claude Code status line)
 - [ ] Clone this repository and run `./agent-config deploy`
+- [ ] Verify the macOS iTerm2 and Cursor / Grok Build appearance as part of deployment
 - [ ] Clone `global-memory` and run `./bin/setup` (see the [global-memory README](../global-memory/README.md))
 - [ ] Enable the browse plugin in Cursor
 - [ ] Run `npm install` once in the browse plugin directory
@@ -79,6 +80,24 @@ cd ai-coding-config
 ```
 
 This writes skills, commands and rules to every installed tool and installs the official Claude Code plugins.
+
+### macOS iTerm2 and Cursor appearance
+
+The default `./agent-config deploy` applies the dark appearance in
+`config/appearance/`: iTerm2 uses the default profile with Menlo 14 and
+a 120-column by 35-row window. The Cursor / Grok Build editor uses its
+built-in dark theme and matching integrated-terminal colors. The editor
+settings live under `~/Library/Application Support/Cursor/User/`.
+Changes merge into the existing default iTerm2 profile and Cursor settings.
+When changed, the original Cursor settings (including JSONC comments) are
+saved alongside the settings file. `--dry-run` leaves settings untouched.
+`--no-sync` skips the macOS appearance step.
+
+The person or agent deploying the repository owns verification. Read back
+both saved configurations, then confirm the colors in a fresh iTerm2
+session and the Cursor editor. If a running instance is using stale
+settings, reload it when safe and verify again. Record which check was
+blocked if an application window cannot be inspected.
 
 ### Global memory (global-memory)
 

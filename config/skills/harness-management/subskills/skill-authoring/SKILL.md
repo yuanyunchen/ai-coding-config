@@ -15,6 +15,15 @@ The reviewed skill-refactor proposal was approved on 2026-07-01. On 2026-07-03 t
 - Put reusable examples in references/examples.md. Keep principles, a format reference and routing in the main file. Tell the reader to select the closest example and use its skeleton before writing.
 - Keep one canonical instance of every caveat or statement about how a mechanism works. When it occurs ≥2 times within a skill, replace duplicates with short pointers.
 
+## Writing goals
+
+Use these rules throughout the guide:
+
+- **General:** Keep guidance reusable beyond one workflow or agent runtime unless the user specifically asks for that scope.
+- **Clear:** Order information so the reader can follow each decision and action; state conditions where they matter.
+- **Simple:** Omit technical details, full structural JSON schemas, and long code that belong in the implementation, not in the instructions.
+- **Consolidated:** Avoid repeated instructions and narration about prior sessions, attempts, failures, or how the guidance was developed.
+
 ## Workflow instructions
 
 - State the role or aim, when the workflow applies, its required inputs and its deliverable. Keep scope limits next to the instructions they qualify.

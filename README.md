@@ -65,7 +65,7 @@ Run `./agent-config <command> -h` for full options. Every command except `pull` 
 
 | Area | Skills |
 |---|---|
-| Engineering workflow | `coding-partner`, `optimize-partner` (manual), `lean-partner` (manual), `review-partner` (manual), `ponytail`, `webapp-testing`, `claude-delegation`, `codex-delegation` |
+| Engineering workflow | `coding-partner`, `optimize-partner` (manual), `review-partner` (manual), `ponytail`, `webapp-testing`, `claude-delegation`, `codex-delegation` |
 | Planning and design | `design-partner`, `grill-me`, `design-principles`, `teach` |
 | Agent system management | `harness-management`, `skill-partner` (manual), `memory-management`, `workspace-management`, `project-management`, `claude-md-improver`, `writing-rules` |
 | Content extraction | `file-content-extraction`, `webpage-content-extraction`, `pdf` |
@@ -75,13 +75,12 @@ Run `./agent-config <command> -h` for full options. Every command except `pull` 
 
 #### Partner skills
 
-Five optional entry points bring workflows from MyCodeAgent into the existing harness. Invoke them by name using your tool's normal skill controls; they do not replace the default coding or harness workflows.
+Four optional entry points bring workflows from MyCodeAgent into the existing harness. Invoke them by name using your tool's normal skill controls; they do not replace the default coding or harness workflows.
 
 | Manual skill | When to use it | Example request |
 |---|---|---|
 | [`skill-partner`](config/skills/skill-partner/SKILL.md), formerly `mycode-skill` in MyCodeAgent | Turn a repeatable workflow into an agent guide with actionable steps, acceptance evidence, and handoffs. It uses `harness-management` for placement and approvals. | “Use `skill-partner` to document how to run this pipeline and interpret its results.” |
 | [`optimize-partner`](config/skills/optimize-partner/SKILL.md), formerly `myagent-optimize` in MyCodeAgent | Profile a baseline, fix a measured bottleneck, and compare the final candidate against the baseline. A faster path that skips or approximates work stays opt-in until it clears the quality and performance checks. | “Use `optimize-partner` to speed up this pipeline and verify that its outputs still match.” |
-| [`lean-partner`](config/skills/lean-partner/SKILL.md), formerly `mycode-lean` in MyCodeAgent | Deliver the simplest complete solution with lean judgment. The `lite`, `full` and `ultra` levels control how far simplification goes; validation, required behavior and verification are never cut. | “Use `lean-partner` (ultra) to trim this module to the simplest complete version.” |
 | [`review-partner`](config/skills/review-partner/SKILL.md), formerly `mycode-review` in MyCodeAgent | Independent review of a plan, change or named artifact with explicit goal verdicts, or a post-validation cleanup audit. It never edits files or posts comments; fixes need a separate request. | “Use `review-partner` to audit this change's cleanup before handoff.” |
 | [`readme-partner`](config/skills/readme-partner/SKILL.md), formerly `mycode-readme` in MyCodeAgent | Write or revise a concise workflow README grounded in the repository's code, with one Mermaid overview flowchart and a verified example request. | “Use `readme-partner` to write the README for this pipeline.” |
 

@@ -43,10 +43,14 @@ Take the first option that fully works:
 
 Never cut: validation at trust boundaries, error handling that prevents data loss, security, accessibility, the calibration real hardware needs, anything the user asked for.
 
+## Trim affected text
+
+Check docstrings, comments, documentation, and skill instructions your change touches. Correct stale guidance and cut duplication that merely restates the code. Say how to proceed in general terms when that is enough to act; give exact details only when they change a decision or help a reader avoid a mistake. Keep necessary contracts, caveats and examples. Don't reformat or rewrite text your change doesn't touch.
+
 ## Levels
 
 | Level | Behavior |
 |-------|----------|
 | **lite** | Build what was asked. Name the smaller option in one line and let the user pick. |
-| **full** | The rules above. Default. |
-| **ultra** | Also question the request: before building, push back on any part the need does not justify. |
+| **full** | The rules above; consider simpler approaches, not just local trims. Default. |
+| **ultra** | Also question the request: before building, push back on any part the need does not justify, recommend a narrower outcome, and let the user decide any material scope reduction. |
